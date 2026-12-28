@@ -11,8 +11,10 @@ h1{font-size:clamp(25px,5vw,35px);line-height:1.2;letter-spacing:-1.2px;margin:1
 h1 em{font-family:Georgia,serif;font-weight:700}
 .chart-emoji{white-space:nowrap}
 .subtitle{font-size:14px;color:#c1c9d8;margin:0 0 27px}
-.join-button{min-height:44px;width:min(208px,100%);margin:0 auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:0 18px;border-radius:28px;background:linear-gradient(110deg,#2378f4,#2457df);box-shadow:0 8px 24px #1764ee55;color:white;text-decoration:none;font-size:13px;font-weight:800;transition:transform .18s ease,filter .18s ease}
-.join-button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.join-button{min-height:44px;width:min(208px,100%);margin:0 auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:0 18px;border-radius:28px;background:linear-gradient(110deg,#2378f4,#2457df);box-shadow:0 8px 24px #1764ee55;color:white;text-decoration:none;font-size:13px;font-weight:800;transition:transform .18s ease,filter .18s ease;animation:joinBump 1.7s ease-in-out infinite;transform-origin:center}
+.join-button:hover{filter:brightness(1.16);transform:translateY(-2px) scale(1.04);animation-play-state:paused}
+@keyframes joinBump{0%,100%{transform:translateY(0) scale(1);box-shadow:0 8px 24px #1764ee55}12%{transform:translateY(-5px) scale(1.12);box-shadow:0 13px 34px #1764ee99}22%{transform:translateY(1px) scale(.98)}34%{transform:translateY(-2px) scale(1.055);box-shadow:0 10px 29px #1764ee88}46%{transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.join-button{animation:none;transition:none}}
 .join-button:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .telegram-icon{width:17px;height:17px;display:inline-grid;place-items:center;border-radius:50%;background:#fff;color:#2670e9;font-size:11px}
 .microcopy{font-size:9px;color:#aeb7c8;margin:10px 0 8px}

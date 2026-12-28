@@ -26,3 +26,11 @@ Keep the `assets`, `css`, and `js` folders in the same structure. Then open your
 - In Meta Events Manager, use Test Events / Pixel Helper to verify PageView and Lead.
 - Lead is sent only when a visitor actually clicks a configured Join button. A click does not prove that the visitor joined the Telegram channel.
 - Do not use fake member counts or claims. The screenshot's “35K+” is retained as supplied; change it in `index.html` if it is not accurate.
+
+
+## CTA animation update
+Both Join Our Free Channel buttons now have a gentle repeating pulse/lift animation to draw attention without aggressive flashing. Animation is disabled for visitors who request reduced motion in their device settings.
+
+
+## CTA animation update
+The Join buttons now use a more noticeable but controlled bump/pulse animation (small bounce + scale pop). Hover pauses the animation; reduced-motion accessibility preference disables it.
